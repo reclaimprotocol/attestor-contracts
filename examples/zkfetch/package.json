@@ -11,7 +11,7 @@
   "description": "",
   "dependencies": {
     "@reclaimprotocol/js-sdk": "^4.2.3",
-    "@reclaimprotocol/zk-fetch": "^0.4.0",
+    "@reclaimprotocol/zk-fetch": "^2.1.0",
     "dotenv": "^16.4.5",
     "ethers": "5.7",
     "js-base64": "^3.7.7"
